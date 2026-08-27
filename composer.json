@@ -1,0 +1,15 @@
+{
+    "name": "assane/pakagist_core",
+    "autoload": {
+        "psr-4": {
+            "Assane\\PakagistCore\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Ton Prenom Nom",
+            "email": "ton@email.com"
+        }
+    ],
+    "require": {}
+}
